@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 """tools/preflight.py must pass a good tree and name what is wrong in a bad one.
 
 The installer refuses to touch /opt unless this check exits 0, so a false pass

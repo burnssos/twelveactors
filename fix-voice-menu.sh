@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # One-shot root fix for the Twelve Actors bridge on this box.
 #   1. installs the command-spy plugin (diagnostic: shows what the DoD:S client
 #      actually sends when you use C / V / B, and when you type in chat)

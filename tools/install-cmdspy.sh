@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Install the temporary command-sniffer plugin (diagnoses what the DoD:S client
 # actually sends for the radio menu / chat).
 # Run as:  sudo <repo>/tools/install-cmdspy.sh

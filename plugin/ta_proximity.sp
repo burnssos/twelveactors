@@ -1,5 +1,5 @@
 // SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-// SPDX-License-Identifier: MPL-2.0 OR GPL-3.0-or-later
+// SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense OR GPL-3.0-or-later
 //
 // Dual-offered because this plugin is compiled against SourceMod (GPL-3.0) via
 // #include <sourcemod>, so the compiled .smx is a combination rather than a

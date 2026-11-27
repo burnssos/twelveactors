@@ -1,6 +1,6 @@
 #!/bin/bash
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Install the plugin built from the fixed source (plugin/twelveactors.sp), then show
 # whether the poll timer is alive. Source fixes included:
 #   1. StartTimers() rebuilds the 0.4s poll + 3s roster timers on plugin start

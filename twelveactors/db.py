@@ -1,5 +1,5 @@
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 """SQLite state: bot roster, persona binding, per-bot memory, turn log."""
 from __future__ import annotations
 

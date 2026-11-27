@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 """Check that a Twelve Actors source tree is complete before it is installed.
 
     python3 tools/preflight.py [SOURCE_DIR]     # default: the tree this file is in

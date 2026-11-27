@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Switch the Twelve Actors daemon's model in the live data dir and restart it.
 #
 #   sudo bash install-model-switch.sh <model-id>

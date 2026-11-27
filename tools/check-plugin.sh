@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Compile every shipped plugin with the server's own SourceMod compiler.
 #
 #   tools/check-plugin.sh                 # tree = parent of tools/

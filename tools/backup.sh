@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Snapshot everything needed to get back to "now" before a big change.
 #
 #   tools/backup.sh [DESTDIR]        # default ~/backups/twelveactors-<timestamp>

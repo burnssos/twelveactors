@@ -1,24 +1,15 @@
-This is free and unencumbered software released into the public domain.
+twelveactors is offered under any ONE of three licences, at your option:
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+  * MPL-2.0      — see LICENSE-MPL-2.0
+  * MIT          — see LICENSE-MIT
+  * Unlicense    — see LICENSE-UNLICENSE
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+Machine-readable form: SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+You do not have to tell anyone which one you picked, and you may take a
+different one for a different use. Pick whichever suits you. If you have no
+particular preference and want the patent grant, take MPL-2.0.
 
-For more information, please refer to <https://unlicense.org>
+The SourceMod plugins in plugin/ carry one additional option,
+GPL-3.0-or-later, so they can be distributed inside GPL-3.0 combinations —
+see the Licence section of README.md.

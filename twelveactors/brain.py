@@ -1,5 +1,5 @@
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 """The brain: turn a chat line or a game event into one short in-character reply
 plus a voice act to bark with.
 

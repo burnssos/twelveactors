@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Deploy the Twelve Actors build that turns the radio keys into chat events, then
 # prove it works end to end from the server console.
 # Run once:  sudo bash $HERE/install-radio-menu.sh

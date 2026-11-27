@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Install the Twelve Actors Echo diagnostic plugin and load it live.
 #   sudo ./tools/install-ta-echo.sh
 # It prints, in your game chat, every radio/mic/chat command the server

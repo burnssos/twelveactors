@@ -1,5 +1,5 @@
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 """Keep the bots in their lane, before the model is ever called.
 
 The daemon pays for every turn it sends upstream. Most of what a public server

@@ -1,6 +1,6 @@
 #!/bin/sh
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Fix the RCBot2 "ERRORNAME committed suicide" spam on the DoD:S server.
 #
 # What it installs (both verified on a sandbox server on port 27016):
