@@ -1,5 +1,5 @@
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 """Prompt-shape tests: a player name is data, never structure.
 
 Names come from the game engine, so they are the one field we do not control.

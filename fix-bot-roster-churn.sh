@@ -1,6 +1,6 @@
 #!/bin/sh
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Stop the dods_botfill / RCBot2 roster churn on the DoD:S server.
 #
 # Cause: config.ini sets rcbotd config max_bots 12. max_bots is a TOTAL-PLAYER

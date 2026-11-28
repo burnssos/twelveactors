@@ -1,5 +1,5 @@
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 """Minimal VPK reader (v1/v2), stdlib only.
 
 Reads the directory tree of a Source VPK and can extract embedded or

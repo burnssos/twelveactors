@@ -1,6 +1,6 @@
 #!/bin/sh
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # rename-bots.sh — switch the Twelve Actors cast to the new names, keeping history.
 #
 #   Team USA (6):     John, Paul, Frank, Donald, Thomas, Edward

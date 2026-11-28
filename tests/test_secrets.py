@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 """tools/check-secrets.py must catch real keys and leave placeholders alone.
 
 make-dist.sh aborts a build on this check, so both error directions matter: a

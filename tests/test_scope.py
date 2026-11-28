@@ -1,5 +1,5 @@
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 """Scope gate tests: the lines here are real ones from in.tsv, plus traps.
 
 Run: python3 -m pytest tests -q   (or python3 tests/test_scope.py)

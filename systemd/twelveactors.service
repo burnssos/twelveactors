@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Twelve Actors contributors
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 [Unit]
 Description=Twelve Actors NPC conversation daemon (Day of Defeat: Source)
 After=network-online.target dods.service

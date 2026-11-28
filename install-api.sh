@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Update the API endpoint / key / model the Twelve Actors daemon uses.
 #
 #   sudo bash install-api.sh                       # interactive: Enter keeps a value

@@ -1,5 +1,5 @@
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 """Voice bank: discover a game's shipped speech clips and index them by act.
 
 Nothing is extracted to disk by default; clips are read from the VPK on demand

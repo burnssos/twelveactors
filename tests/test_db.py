@@ -1,5 +1,5 @@
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 """Storage tests: hostile chat text is data, never SQL.
 
 The gate refuses injection-shaped lines (scope.classify -> "injection"), but

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Build the distributable from this tree.
 #
 #   ./make-dist.sh            -> ~/share/twelveactors-1.0.0/{.tar.gz,.zip}

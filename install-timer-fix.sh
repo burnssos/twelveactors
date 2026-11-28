@@ -1,6 +1,6 @@
 #!/bin/bash
 # SPDX-FileCopyrightText: 2026 Twelve Actors contributors
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Install the poll-timer fix: without it, the repeating poll timer dies at every
 # map change and barks stop being played (they are still written to out.tsv).
 HERE=$(cd "$(dirname "$0")" && pwd)

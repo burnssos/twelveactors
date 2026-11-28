@@ -11,7 +11,7 @@ Players type to a bot by name and get an in-character answer in team chat, follo
 ![RCBot2](https://img.shields.io/badge/bots-RCBot2-7fa7d4)
 ![Python 3.9+, stdlib only](https://img.shields.io/badge/python-3.9%2B%20stdlib%20only-79b47a)
 ![No GPU, no TTS](https://img.shields.io/badge/GPU%20%2F%20TTS-not%20needed-8b98a5)
-![License MPL-2.0](https://img.shields.io/badge/license-MPL--2.0-c98a7a)
+![License MPL-2.0 | MIT | Unlicense](https://img.shields.io/badge/license-MPL--2.0%20%7C%20MIT%20%7C%20Unlicense-blue)
 
 [Website](https://twelveactors.com) · [Install](#install) · [Bot fixes](#bot-fixes-for-dods) · [How it works](#how-it-works) · [Rebuild guide](HERMES-REBUILD.md)
 
@@ -682,14 +682,15 @@ Get your waypoints from the link above, as RCBot2 intends.
 
 ## Licence
 
-MPL-2.0 for Twelve Actors' own code — see [LICENSE](LICENSE). Every source file
-carries the two SPDX lines (`SPDX-FileCopyrightText` and
-`SPDX-License-Identifier: MPL-2.0`) so a file lifted out of the tree still
-travels with its terms. The Mozilla Public License requires the notice in
-Exhibit A where practical; the SPDX identifier plus the `LICENSE` file it
-points at is the REUSE convention for that notice, and is what we ship.
+Twelve Actors' own code is offered under **MPL-2.0 OR MIT OR Unlicense, at
+your option**. See `LICENSE` for the offer and `LICENSE-MPL-2.0`,
+`LICENSE-MIT` and `LICENSE-UNLICENSE` for the full texts. You do not need to
+notify anyone which you take, and you may take a different one for a
+different use. Every source file carries the SPDX identifier
+`MPL-2.0 OR MIT OR Unlicense` so a file lifted out of the tree travels with
+its terms.
 
-What MPL-2.0 asks in practice is per-file: run Twelve Actors unmodified on your own
+**If you take the MPL option:** what MPL-2.0 asks in practice is per-file: run Twelve Actors unmodified on your own
 server and you owe nothing beyond the grant. Modify `twelveactors/bridge.py` and
 distribute it — in a zip, in a container, on a fork — and that file, with your
 changes in Source Code Form, has to go out under MPL-2.0 as well. Files you did
@@ -720,12 +721,18 @@ plugins are derivative works which must be GPL-compatible
 
 MPL-2.0 was designed to be compatible here; it just has to be said out loud. So:
 
-> **Every SourceMod plugin in `plugin/` is offered under MPL-2.0 OR
-> GPL-3.0-or-later, at your option** — `twelveactors.sp`, `ta_bots_rcbot2.sp`,
+> Every SourceMod plugin in `plugin/` is offered under **MPL-2.0 OR MIT OR
+> Unlicense OR GPL-3.0-or-later**, at your option — `twelveactors.sp`, `ta_bots_rcbot2.sp`,
 > `ta_botjoin.sp`, `ta_botjoin_experimental.sp`, `ta_cmdspy.sp`,
 > `ta_humancap.sp` and `ta_proximity.sp`. Each carries that SPDX identifier and
 > none carries the "Incompatible With Secondary Licenses" notice, so §3.3
 > applies and a GPL-3.0 distribution of the compiled plugin is permitted.
+
+MIT and Unlicense are compatible with GPL-3.0 outright, so the plugins can
+enter a GPL-3.0 distribution whichever rung you take. §3.3 is what makes the
+**MPL** rung work for that same purpose. Unlicense is a public-domain
+dedication with a lax fallback licence, and the FSF lists it as compatible
+with the GNU GPL (<https://www.gnu.org/licenses/license-list.html#Unlicense>).
 
 The client-side parts never touch SourceMod, so this does not reach them. That
 containment is the point of keeping the parts separate in the first place.
