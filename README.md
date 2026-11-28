@@ -731,9 +731,8 @@ MPL-2.0 was designed to be compatible here; it just has to be said out loud. So:
 MIT and Unlicense are compatible with GPL-3.0 outright, so the plugins can
 enter a GPL-3.0 distribution whichever rung you take. §3.3 is what makes the
 **MPL** rung work for that same purpose. Unlicense is a public-domain
-dedication and is generally treated as GPL-compatible, but it is not on the
-FSF's licence list, so if GPL compatibility is what you need, take the MPL or
-MIT rung.
+dedication with a lax fallback licence, and the FSF lists it as compatible
+with the GNU GPL (<https://www.gnu.org/licenses/license-list.html#Unlicense>).
 
 The client-side parts never touch SourceMod, so this does not reach them. That
 containment is the point of keeping the parts separate in the first place.

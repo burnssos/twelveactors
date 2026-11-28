@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 burnssos
+# SPDX-FileCopyrightText: 2026 Twelve Actors contributors
 # SPDX-License-Identifier: MPL-2.0 OR MIT OR Unlicense
 # Full, revertible backup of the DoD:S server + bot stack + twelveactors bridge.
 # Run as root:  sudo /home/admin1/dods-backup.sh
